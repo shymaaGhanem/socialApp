@@ -1,0 +1,1 @@
+import{Bb as a,Pa as n,mb as o,nb as i}from"./chunk-4FUFNAB4.js";var s=class t{static \u0275fac=function(e){return new(e||t)};static \u0275cmp=n({type:t,selectors:[["app-login"]],decls:2,vars:0,template:function(e,l){e&1&&(o(0,"p"),a(1,"login works!"),i())},encapsulation:2})};export{s as Login};

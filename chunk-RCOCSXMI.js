@@ -1,0 +1,1 @@
+import{Bb as n,Pa as r,mb as s,nb as i}from"./chunk-4FUFNAB4.js";var o=class t{static \u0275fac=function(e){return new(e||t)};static \u0275cmp=r({type:t,selectors:[["app-register"]],decls:2,vars:0,template:function(e,p){e&1&&(s(0,"p"),n(1,"register works!"),i())},encapsulation:2})};export{o as Register};
